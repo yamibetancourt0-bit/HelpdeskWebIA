@@ -1,0 +1,18 @@
+## .NET build output
+bin/
+obj/
+.vs/
+
+## Visual Studio user files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## ASP.NET Core development secrets
+appsettings.Local.json
+secrets.json
+
+## OS files
+.DS_Store
+Thumbs.db

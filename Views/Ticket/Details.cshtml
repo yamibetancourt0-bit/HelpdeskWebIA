@@ -1,0 +1,2 @@
+@model HelpDeskIA2.Models.Ticket
+@{ ViewData["Title"] = "Detalle"; }<h1>@Model.TicketNumber</h1><dl><dt>Título</dt><dd>@Model.Title</dd><dt>Descripción</dt><dd>@Model.Description</dd><dt>Estado</dt><dd>@Model.Status.Name</dd><dt>Prioridad</dt><dd>@Model.Priority.Name</dd><dt>Creado</dt><dd>@Model.CreatedAt.ToUniversalTime()</dd></dl>

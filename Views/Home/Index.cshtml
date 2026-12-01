@@ -1,0 +1,9 @@
+﻿@{
+    ViewData["Title"] = "Inicio";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Gestión de tickets</h1>
+    <p class="lead">HelpDeskWeb centraliza las solicitudes de soporte de tu organización.</p>
+    @if (User.Identity?.IsAuthenticated != true) { <a class="btn btn-primary" asp-controller="Account" asp-action="Login">Iniciar sesión</a> <a class="btn btn-outline-primary" asp-controller="Account" asp-action="Register">Registrarse</a> }
+</div>

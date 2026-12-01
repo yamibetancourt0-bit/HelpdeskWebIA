@@ -1,0 +1,30 @@
+@model IReadOnlyList<HelpDeskIA2.Models.Ticket>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Número</th>
+            <th>Título</th>
+            <th>Estado</th>
+            <th>Prioridad</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.TicketNumber</td>
+                <td>@item.Title</td>
+                <td>@item.Status.Name</td>
+                <td>@item.Priority.Name</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id">Detalle</a>
+                    @if (User.IsInRole("Admin"))
+                    {
+                        <a asp-action="Edit" asp-route-id="@item.Id">Editar</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

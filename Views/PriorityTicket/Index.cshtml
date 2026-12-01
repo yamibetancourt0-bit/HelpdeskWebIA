@@ -1,0 +1,2 @@
+@model IEnumerable<HelpDeskIA2.Models.PriorityTicket>
+@{ ViewData["Title"] = "Prioridades"; }<h1>Prioridades</h1><a class="btn btn-primary mb-3" asp-action="Create">Nueva</a><table class="table"><tbody>@foreach (var item in Model) { <tr><td>@item.Name</td><td><a asp-action="Edit" asp-route-id="@item.Id">Editar</a></td></tr> }</tbody></table>
